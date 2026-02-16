@@ -1,0 +1,29 @@
+.grid-row {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+}
+
+#grid-container {
+    display: flex;
+    flex-direction: column;
+    border-collapse: collapse;
+    height: 50vw;
+    width: 50vw;
+    aspect-ratio: 1 / 1;
+}
+
+.grid-cell {
+    flex: 1;
+    aspect-ratio: 1 / 1;
+    border-top: 1px solid black;
+    border-left: 1px solid black;
+}
+
+.grid-row:last-child .grid-cell {
+    border-bottom: 1px solid black;
+}
+
+.grid-cell:last-child {
+    border-right: 1px solid black;
+}
